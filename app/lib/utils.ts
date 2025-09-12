@@ -16,3 +16,5 @@ export function formatSize(bytes: number, decimals: number = 2): string {
   // Format the number with the specified decimals
   return parseFloat((bytes / Math.pow(k, i)).toFixed(decimals)) + ' ' + sizes[i];
 }
+
+export const generateUUID = () => crypto.randomUUID()

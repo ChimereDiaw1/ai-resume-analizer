@@ -1,4 +1,4 @@
-import { formatSize } from './utils';
+import { formatSize } from './lib/utils';
 
 // Test the formatSize function with various inputs
 console.log('Testing formatSize function:');
