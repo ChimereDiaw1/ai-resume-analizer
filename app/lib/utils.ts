@@ -4,6 +4,12 @@
  * @param decimals - Number of decimal places to show (default: 2)
  * @returns A formatted string with appropriate unit (B, KB, MB, GB, TB)
  */
+import {twMerge} from "tailwind-merge";
+import clsx, {type ClassValue} from "clsx";
+
+export function cn( ... inputs : ClassValue[] ){
+  return twMerge(clsx(inputs))
+}
 export function formatSize(bytes: number, decimals: number = 2): string {
   if (bytes === 0) return '0 Bytes';
   
